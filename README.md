@@ -51,11 +51,11 @@ Docker Compose
 
 ## Swagger
 
-http://IP_DA_VM:8080/swagger-ui/index.html
+http://20.110.234.166:8080/swagger-ui/index.html
 
 ## Banco H2 Console
 
-http://IP_DA_VM:81
+http://20.110.234.166:81
 
 # How To - Instalação da Solução
 
